@@ -1,0 +1,7 @@
+# Allow-list: only code is tracked. Exports, caches and reports hold personal data.
+*
+!.gitignore
+!*.py
+!README.md
+private/
+__pycache__/
